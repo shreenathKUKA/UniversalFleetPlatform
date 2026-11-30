@@ -5,6 +5,7 @@ C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Mod
 C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\UFP.Modules.Identity.Contracts.AssemblyInfoInputs.cache
 C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\UFP.Modules.Identity.Contracts.AssemblyInfo.cs
 C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\UFP.Modules.Identity.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\UFP.Modules.Identity.Contracts.sourcelink.json
 C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\UFP.Modules.Identity.Contracts.dll
 C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\refint\UFP.Modules.Identity.Contracts.dll
 C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Identity\UFP.Modules.Identity.Contracts\obj\Debug\net10.0\UFP.Modules.Identity.Contracts.pdb

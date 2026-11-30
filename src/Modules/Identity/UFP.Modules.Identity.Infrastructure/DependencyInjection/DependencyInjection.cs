@@ -3,6 +3,8 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using UFP.Modules.Identity.Application.Interfaces;
+using UFP.Modules.Identity.Infrastructure.Authentication;
 using UFP.Modules.Identity.Infrastructure.Identity;
 using UFP.Modules.Identity.Infrastructure.Persistence;
 
@@ -12,8 +14,19 @@ namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
     {
         public static IServiceCollection AddIdentityModule(this IServiceCollection services, IConfiguration configuration)
     {
+
+
+        // Get the connection string from the configuration-------------------------------------------------------------------
         var connectionString =configuration.GetConnectionString("UfpDatabase") 
         ?? throw new InvalidOperationException("Connection String was nor found");
+
+
+
+
+
+
+
+        // Add DbContext with PostgreSQL provider and configure migrations history table---------------------------------------
 
         services.AddDbContext<UFPIdentityDbContext>(options => options.UseNpgsql(connectionString ,npgsql => {
             npgsql.MigrationsHistoryTable(
@@ -21,6 +34,12 @@ namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
             }));
 
 
+
+
+
+
+
+        // Add Identity services and configure options-------------------------------------------------------------------------
         services.AddIdentity<ApplicationUser, ApplicationRole>(options =>
         {
             options.User.RequireUniqueEmail = true;
@@ -38,6 +57,10 @@ namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
         .AddDefaultTokenProviders();
 
 
+
+
+
+        // Configure cookie settings for authentication-------------------------------------------------------------------
         services.ConfigureApplicationCookie(options =>
         {
             options.Cookie.Name = "ufp.auth";
@@ -65,7 +88,19 @@ namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
                     context.Response.StatusCode = 403;
                     return Task.CompletedTask;
                 };
-        });
+        } );
+
+
+
+
+
+    // Add services for accessing the current user and identity operations--------------------------------------------------
+        services.AddHttpContextAccessor();
+
+        services.AddScoped<ICurrentUserService, CurrentUserService>();
+        
+        services.AddScoped< IIdentityService, IdentityService>();
+            
 
         return services;
     }

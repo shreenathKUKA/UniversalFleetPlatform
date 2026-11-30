@@ -1,6 +1,6 @@
-@UFP.API_HostAddress = http://localhost:5216
+@HostAddress = http://localhost:5216
 
-GET {{UFP.API_HostAddress}}/weatherforecast/
+GET {{HostAddress}}/health
 Accept: application/json
 
 ###

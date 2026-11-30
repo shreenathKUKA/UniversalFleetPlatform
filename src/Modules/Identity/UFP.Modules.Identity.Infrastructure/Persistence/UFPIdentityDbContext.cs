@@ -1,27 +1,30 @@
-
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.AspNetCore.Identity;
+using UFP.Modules.Identity.Domain.Entities;
 using UFP.Modules.Identity.Infrastructure.Identity;
 
+namespace UFP.Modules.Identity.Infrastructure.Persistence;
 
-
-
-
-
-
-namespace UFP.Modules.Identity.Infrastructure.Persistence
+public sealed class UFPIdentityDbContext
+    : IdentityDbContext<
+        ApplicationUser,
+        ApplicationRole,
+        Guid>
 {
-    public sealed class UFPIdentityDbContext : IdentityDbContext<ApplicationUser, ApplicationRole, Guid>
+    public UFPIdentityDbContext(
+        DbContextOptions<UFPIdentityDbContext> options)
+        : base(options)
     {
-        public UFPIdentityDbContext(DbContextOptions<UFPIdentityDbContext> options): base(options)
-        {
+    }
 
-        }
+    public DbSet<AuthenticationAudit>
+        AuthenticationAudits => Set<AuthenticationAudit>();
 
-        protected override void OnModelCreating(ModelBuilder builder)
-        {
-            base.OnModelCreating(builder);
+    protected override void OnModelCreating(
+        ModelBuilder builder)
+    {
+        base.OnModelCreating(builder);
 
         builder.HasDefaultSchema("identity");
 
@@ -55,15 +58,34 @@ namespace UFP.Modules.Identity.Infrastructure.Persistence
             entity.HasIndex(x => x.NormalizedEmail)
                 .IsUnique();
 
-            entity.HasIndex(x => x.IsActive)
-                .IsUnique();
+            entity.HasIndex(x => x.IsActive);
 
-            entity.HasIndex(x => x.CreatedAtUtc)
-                .IsUnique();
-
-                
+            entity.HasIndex(x => x.CreatedAtUtc);
         });
-        }
-        
+
+        builder.Entity<AuthenticationAudit>(entity =>
+        {
+            entity.ToTable("authentication_audits");
+
+            entity.HasKey(x => x.Id);
+
+            entity.Property(x => x.Email)
+                .HasMaxLength(320)
+                .IsRequired();
+
+            entity.Property(x => x.Action)
+                .HasMaxLength(100)
+                .IsRequired();
+
+            entity.Property(x => x.FailureReason)
+                .HasMaxLength(500);
+
+            entity.Property(x => x.IpAddress)
+                .HasMaxLength(100);
+
+            entity.HasIndex(x => x.Email);
+
+            entity.HasIndex(x => x.CreatedAtUtc);
+        });
     }
 }

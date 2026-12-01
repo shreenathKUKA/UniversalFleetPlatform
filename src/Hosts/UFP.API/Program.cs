@@ -1,11 +1,52 @@
 using UFP.Modules.Identity.Infrastructure.DependencyInjection;
 using UFP.Modules.Identity.Infrastructure.Seed;
-
+using Microsoft.OpenApi;
+using UFP.Modules.Identity.Application.Interfaces;
+using UFP.Modules.Identity.Contracts.Authentication;
+using UFP.API.Endpoints.Identity;
 var builder = WebApplication.CreateBuilder(args);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 // Swagger
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Type = SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        Description = "Enter your JWT access token."
+    });
+
+    options.AddSecurityRequirement(document =>
+        new OpenApiSecurityRequirement
+        {
+            [new OpenApiSecuritySchemeReference("Bearer", document)] = []
+        });
+});
+
+
+
+
+
+
+
+
+
 
 // UFP modules
 builder.Services.AddIdentityModule(builder.Configuration);
@@ -35,6 +76,9 @@ app.UseHttpsRedirection();
 
 app.UseAuthentication();
 app.UseAuthorization();
+
+
+app.MapIdentityEndpoints();
 
 // Health endpoint
 app.MapGet("/health", () =>

@@ -1,6 +1,24 @@
 @HostAddress = http://localhost:5216
+@AccessToken = paste-token-here
 
 GET {{HostAddress}}/health
 Accept: application/json
 
 ###
+
+### Login
+POST {{HostAddress}}/api/identity/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "replace-with-a-valid-password"
+}
+
+### Current user (paste the access token from the login response)
+GET {{HostAddress}}/api/identity/me
+Authorization: Bearer {{AccessToken}}
+
+### Logout (stateless: the client must discard the access token)
+POST {{HostAddress}}/api/identity/logout
+Authorization: Bearer {{AccessToken}}

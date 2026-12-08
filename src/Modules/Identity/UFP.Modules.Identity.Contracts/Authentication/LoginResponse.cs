@@ -8,6 +8,11 @@ namespace UFP.Modules.Identity.Contracts.Authentication
     public sealed record LoginResponse
     (
         bool IsAuthenticated,
-        string Message
+        string Message,
+        string? AccessToken,
+        string? RefreshToken,
+        DateTimeOffset? ExpiresAtUtc
     );
+
+
 }

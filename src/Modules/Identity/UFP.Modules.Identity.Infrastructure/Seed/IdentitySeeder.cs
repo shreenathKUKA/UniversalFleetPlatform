@@ -22,7 +22,7 @@ namespace UFP.Modules.Identity.Infrastructure.Seed
             _userManager = userManager;
             _configuration = configuration;
         }
-        
+
         public async Task SeedAsync()
         {
             // Seed/create roles
@@ -34,40 +34,40 @@ namespace UFP.Modules.Identity.Infrastructure.Seed
 
         private async Task SeedRolesAsync()
         {
-            foreach(var role in UfpRoles.All)
+            foreach (var role in UfpRoles.All)
             {
-                if(!await _roleManager.RoleExistsAsync(role))
+                if (!await _roleManager.RoleExistsAsync(role))
                 {
                     await _roleManager.CreateAsync(new ApplicationRole { Name = role });
                 }
             }
-            
+
         }
 
         private async Task SeedSuperAdministratorAsync()
         {
-            var email = _configuration["SeedSuperAdmin : Email"];
-            var password = _configuration["SeedSuperAdmin : Password"];
+            var email = _configuration["SeedSuperAdmin:Email"];
+            var password = _configuration["SeedSuperAdmin:Password"];
 
 
-            if(string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(password))
+            if (string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(password))
             {
                 throw new InvalidOperationException("SeedSuperAdmin credentials are not configured properly.");
             }
 
 
             var existingSuperAdmin = await _userManager.FindByEmailAsync(email);
-            if(existingSuperAdmin == null)
+            if (existingSuperAdmin == null)
             {
                 var superAdminUser = new ApplicationUser
                 {
-                Id = Guid.NewGuid(),
-                UserName = email,
-                Email = email,
-                DisplayName = "System Super-Administrator",
-                EmailConfirmed = true,
-                IsActive = true,
-                MustChangePassword = false 
+                    Id = Guid.NewGuid(),
+                    UserName = email,
+                    Email = email,
+                    DisplayName = "System Super-Administrator",
+                    EmailConfirmed = true,
+                    IsActive = true,
+                    MustChangePassword = false
                 };
 
 
@@ -76,19 +76,19 @@ namespace UFP.Modules.Identity.Infrastructure.Seed
 
 
 
-                if(!result.Succeeded)
+                if (!result.Succeeded)
                 {
                     var errors = string.Join(", ", result.Errors.Select(e => e.Description));
                     throw new InvalidOperationException($"Failed to create Super Administrator user: {errors}");
                 }
 
                 await _userManager.AddToRoleAsync(superAdminUser, UfpRoles.SuperAdministrator);
-                
-                            
 
 
 
-            
+
+
+
             }
         }
     }

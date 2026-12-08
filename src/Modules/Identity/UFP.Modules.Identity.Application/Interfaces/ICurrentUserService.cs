@@ -10,5 +10,9 @@ namespace UFP.Modules.Identity.Application.Interfaces
         Guid? UserId { get; }
 
         string? Email { get; }
+
+        string? jti { get; }
+
+        DateTime? AccessTokenExpiresAtUtc { get; }
     }
 }

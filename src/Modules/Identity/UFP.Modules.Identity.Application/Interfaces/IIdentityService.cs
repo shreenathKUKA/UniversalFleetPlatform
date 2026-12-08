@@ -12,9 +12,11 @@ namespace UFP.Modules.Identity.Application.Interfaces
 
         Task LogoutAsync();
 
-        Task <CurrentUserResponse?> GetCurrentUserAsync();
+        Task<CurrentUserResponse?> GetCurrentUserAsync();
 
         Task<bool> ChangePasswordAsync(Guid userId, string currentPassword, string newPassword);
-        
+
+        Task<RefreshTokenResponse?> RefreshTokenAsync(RefreshTokenRequest request);
+
     }
 }

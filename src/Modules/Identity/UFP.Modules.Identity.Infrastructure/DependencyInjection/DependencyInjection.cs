@@ -1,23 +1,29 @@
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using UFP.Modules.Identity.Application.Interfaces;
 using UFP.Modules.Identity.Infrastructure.Authentication;
 using UFP.Modules.Identity.Infrastructure.Identity;
 using UFP.Modules.Identity.Infrastructure.Persistence;
+using UFP.Modules.Identity.Infrastructure.Security;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using UFP.Modules.Identity.Infrastructure.Seed;
+using src.BuildingBlocks.UFP.Caching.Abstractions;
+using System.IdentityModel.Tokens.Jwt;
 
 namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
 
-    public static class DependencyInjection
-    {
-        public static IServiceCollection AddIdentityModule(this IServiceCollection services, IConfiguration configuration)
+public static class DependencyInjection
+{
+    public static IServiceCollection AddIdentityModule(this IServiceCollection services, IConfiguration configuration)
     {
 
 
         // Get the connection string from the configuration-------------------------------------------------------------------
-        var connectionString =configuration.GetConnectionString("UfpDatabase") 
+        var connectionString = configuration.GetConnectionString("UfpDatabase")
         ?? throw new InvalidOperationException("Connection String was nor found");
 
 
@@ -28,10 +34,11 @@ namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
 
         // Add DbContext with PostgreSQL provider and configure migrations history table---------------------------------------
 
-        services.AddDbContext<UFPIdentityDbContext>(options => options.UseNpgsql(connectionString ,npgsql => {
+        services.AddDbContext<UFPIdentityDbContext>(options => options.UseNpgsql(connectionString, npgsql =>
+        {
             npgsql.MigrationsHistoryTable(
-            "__ef_migrations_history","identity");
-            }));
+            "__ef_migrations_history", "identity");
+        }));
 
 
 
@@ -48,59 +55,93 @@ namespace UFP.Modules.Identity.Infrastructure.DependencyInjection;
             options.Password.RequireUppercase = true;
             options.Password.RequireLowercase = true;
             options.Lockout.MaxFailedAccessAttempts = 5;
-                    options.Lockout.DefaultLockoutTimeSpan =
-                        TimeSpan.FromMinutes(15);
+            options.Lockout.DefaultLockoutTimeSpan =
+                TimeSpan.FromMinutes(15);
 
-                    options.SignIn.RequireConfirmedEmail = false;
+            options.SignIn.RequireConfirmedEmail = false;
         })
         .AddEntityFrameworkStores<UFPIdentityDbContext>()
         .AddDefaultTokenProviders();
 
 
+        // Configure JWT authentication--------------------------------------------------------------------------------------
+        services.Configure<JwtOptions>(configuration.GetSection(JwtOptions.SectionName));
+        var jwtOptions =
+            configuration
+                .GetSection(JwtOptions.SectionName)
+                .Get<JwtOptions>()
+            ?? throw new InvalidOperationException(
+                "JWT configuration is missing.");
 
+        services
+            .AddAuthentication(
+                JwtBearerDefaults.AuthenticationScheme)
+            .AddJwtBearer(options =>
+            {
+                options.TokenValidationParameters =
+                    new TokenValidationParameters
+                    {
+                        ValidateIssuer = true,
 
+                        ValidateAudience = true,
 
-        // Configure cookie settings for authentication-------------------------------------------------------------------
-        services.ConfigureApplicationCookie(options =>
-        {
-            options.Cookie.Name = "ufp.auth";
+                        ValidateLifetime = true,
 
-            options.Cookie.HttpOnly = true;
+                        ClockSkew = TimeSpan.Zero,
 
-            options.Cookie.SameSite =
-                SameSiteMode.Strict;
+                        ValidateIssuerSigningKey = true,
 
-            options.SlidingExpiration = true;
+                        ValidIssuer =
+                            jwtOptions.Issuer,
 
-            options.ExpireTimeSpan =
-                TimeSpan.FromMinutes(30);
+                        ValidAudience =
+                            jwtOptions.Audience,
 
-            options.Events.OnRedirectToLogin =
-                context =>
+                        IssuerSigningKey =
+                            new SymmetricSecurityKey(
+                                Encoding.UTF8.GetBytes(
+                                    jwtOptions.SecretKey))
+                    };
+            
+            
+            options.Events = new JwtBearerEvents
+            {
+                OnTokenValidated = async context =>
                 {
-                    context.Response.StatusCode = 401;
-                    return Task.CompletedTask;
-                };
+                    var tokenRevocationService = context.HttpContext.RequestServices.GetRequiredService<ITokenRevocationService>();
+                    
+                    var jti = context.Principal?.FindFirst(JwtRegisteredClaimNames.Jti)?.Value;
+                    if(string.IsNullOrEmpty(jti))
+                    {
+                        context.Fail("Token does not contain a jti claim.");
+                        return;
+                    }
 
-            options.Events.OnRedirectToAccessDenied =
-                context =>
-                {
-                    context.Response.StatusCode = 403;
-                    return Task.CompletedTask;
-                };
-        } );
+                    if(await tokenRevocationService.IsTokenRevokedAsync(jti))
+                    {
+                        context.Fail("Token has been revoked.");
+                    }
+                }
+            };
+            });
+
+        services.AddScoped<IJwtTokenGenerator, JwtTokenGenerator>();
+        services.AddScoped<IGenerateRefreshToken, GenerateRefreshToken>();
 
 
 
 
 
-    // Add services for accessing the current user and identity operations--------------------------------------------------
+
+
+        services.AddScoped<IdentitySeeder>();
+        // Add services for accessing the current user and identity operations--------------------------------------------------
         services.AddHttpContextAccessor();
 
         services.AddScoped<ICurrentUserService, CurrentUserService>();
-        
-        services.AddScoped< IIdentityService, IdentityService>();
-            
+
+        services.AddScoped<IIdentityService, IdentityService>();
+
 
         return services;
     }

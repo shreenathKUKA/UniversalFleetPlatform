@@ -9,18 +9,18 @@ namespace UFP.Modules.Identity.Domain.Entities
     {
         public Guid Id { get; set; }
 
-    public string Email { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
 
-    public string Action { get; set; } = string.Empty;
+        public string Action { get; set; } = string.Empty;
 
-    public bool Success { get; set; }
+        public bool Success { get; set; }
 
-    public string? FailureReason { get; set; }
+        public string? FailureReason { get; set; }
 
-    public string? IpAddress { get; set; }
+        public string? IpAddress { get; set; }
 
-    public DateTimeOffset CreatedAtUtc { get; set; }
-        = DateTimeOffset.UtcNow;
-        
+        public DateTimeOffset CreatedAtUtc { get; set; }
+            = DateTimeOffset.UtcNow;
+
     }
 }

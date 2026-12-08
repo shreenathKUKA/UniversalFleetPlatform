@@ -165,6 +165,36 @@ namespace UFP.Modules.Identity.Infrastructure.Persistence.Migrations
                     b.ToTable("authentication_audits", "identity");
                 });
 
+            modelBuilder.Entity("UFP.Modules.Identity.Domain.Entities.RefreshToken", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTimeOffset>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTimeOffset>("ExpiresAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTimeOffset?>("RevokedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Token")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Token")
+                        .IsUnique();
+
+                    b.ToTable("refresh_tokens", "identity");
+                });
+
             modelBuilder.Entity("UFP.Modules.Identity.Infrastructure.Identity.ApplicationRole", b =>
                 {
                     b.Property<Guid>("Id")

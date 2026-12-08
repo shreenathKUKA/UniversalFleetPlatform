@@ -9,8 +9,8 @@ namespace UFP.Modules.Identity.Contracts.Authentication
     (
         string CurrentPassword,
         string NewPassword
-    
+
     );
-        
-    
+
+
 }

@@ -14,18 +14,20 @@
     <ProjectReference Include="..\UFP.Modules.Identity.Application\UFP.Modules.Identity.Application.csproj" />
     <ProjectReference Include="..\UFP.Modules.Identity.Domain\UFP.Modules.Identity.Domain.csproj" />
     <ProjectReference Include="..\UFP.Modules.Identity.Contracts\UFP.Modules.Identity.Contracts.csproj" />
-  </ItemGroup>
+<ProjectReference Include="..\..\..\BuildingBlocks\UFP.Caching\UFP.Caching.csproj" />  </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.23.0" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.0" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs"
-                  Version="10.0.13" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.23.0" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
   </ItemGroup>
 
 </Project>

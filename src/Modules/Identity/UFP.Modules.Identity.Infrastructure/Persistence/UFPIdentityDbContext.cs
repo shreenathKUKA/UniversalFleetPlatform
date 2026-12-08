@@ -18,6 +18,9 @@ public sealed class UFPIdentityDbContext
     {
     }
 
+    public DbSet<RefreshToken>
+    RefreshTokens => Set<RefreshToken>();
+
     public DbSet<AuthenticationAudit>
         AuthenticationAudits => Set<AuthenticationAudit>();
 
@@ -25,6 +28,12 @@ public sealed class UFPIdentityDbContext
         ModelBuilder builder)
     {
         base.OnModelCreating(builder);
+
+
+        // ...... Here we create Database tables and their relationships, constraints, and indexes for the Identity module--------.
+        //  This is where we define how our entities map to the database schema.    
+
+
 
         builder.HasDefaultSchema("identity");
 
@@ -86,6 +95,18 @@ public sealed class UFPIdentityDbContext
             entity.HasIndex(x => x.Email);
 
             entity.HasIndex(x => x.CreatedAtUtc);
+        });
+
+        builder.Entity<RefreshToken>(entity =>
+        {
+            entity.ToTable("refresh_tokens");
+
+            entity.HasKey(x => x.Id);
+
+            entity.HasIndex(x => x.Token)
+                .IsUnique();
+
+
         });
     }
 }

@@ -1,5 +1,9 @@
 <Solution>
   <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/" />
+  <Folder Name="/src/BuildingBlocks/UFP.Caching/">
+    <Project Path="src/BuildingBlocks/UFP.Caching/UFP.Caching.csproj" />
+  </Folder>
   <Folder Name="/src/Hosts/">
     <Project Path="src/Hosts/UFP.API/UFP.API.csproj" />
   </Folder>

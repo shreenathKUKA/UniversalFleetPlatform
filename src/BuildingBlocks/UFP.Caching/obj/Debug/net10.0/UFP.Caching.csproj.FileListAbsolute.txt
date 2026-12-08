@@ -1,0 +1,13 @@
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\bin\Debug\net10.0\UFP.Caching.deps.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\bin\Debug\net10.0\UFP.Caching.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\bin\Debug\net10.0\UFP.Caching.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.csproj.AssemblyReference.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.AssemblyInfoInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.AssemblyInfo.cs
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.csproj.CoreCompileInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.sourcelink.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\refint\UFP.Caching.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\UFP.Caching.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\BuildingBlocks\UFP.Caching\obj\Debug\net10.0\ref\UFP.Caching.dll

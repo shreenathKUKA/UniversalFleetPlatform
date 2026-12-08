@@ -1,23 +1,14 @@
 using UFP.Modules.Identity.Infrastructure.DependencyInjection;
 using UFP.Modules.Identity.Infrastructure.Seed;
 using Microsoft.OpenApi;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Configuration;
+
+using UFP.Caching.DependencyInjection;
 using UFP.Modules.Identity.Application.Interfaces;
 using UFP.Modules.Identity.Contracts.Authentication;
 using UFP.API.Endpoints.Identity;
 var builder = WebApplication.CreateBuilder(args);
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 // Swagger
@@ -42,12 +33,9 @@ builder.Services.AddSwaggerGen(options =>
 
 
 
+// Add services to the for redis.
 
-
-
-
-
-
+builder.Services.AddCaching(builder.Configuration);
 // UFP modules
 builder.Services.AddIdentityModule(builder.Configuration);
 
@@ -78,6 +66,9 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 
+
+
+// --- Endpoint Calling Section ---------------------------------------------------------------------------------------
 app.MapIdentityEndpoints();
 
 // Health endpoint

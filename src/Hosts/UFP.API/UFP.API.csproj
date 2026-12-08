@@ -14,12 +14,14 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
+    <PackageReference Include="StackExchange.Redis" Version="3.5.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\Modules\Identity\UFP.Modules.Identity.Infrastructure\UFP.Modules.Identity.Infrastructure.csproj" />
     <ProjectReference Include="..\..\Modules\Identity\UFP.Modules.Identity.Application\UFP.Modules.Identity.Application.csproj" />
     <ProjectReference Include="..\..\Modules\Identity\UFP.Modules.Identity.Contracts\UFP.Modules.Identity.Contracts.csproj" />
+    <ProjectReference Include="..\..\BuildingBlocks\UFP.Caching\UFP.Caching.csproj" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.0.0" />
   </ItemGroup>
 

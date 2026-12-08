@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "xAbxjBNrwsY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\khadap\\OneDrive - KUKA AG\\Desktop\\AMR Project\\#Project Main\\UPF\\src\\BuildingBlocks\\UFP.Caching\\UFP.Caching.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khadap\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.0\\microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\khadap\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.13\\microsoft.extensions.dependencyinjection.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\khadap\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.13\\microsoft.extensions.logging.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\khadap\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0\\microsoft.extensions.primitives.10.0.0.nupkg.sha512",
+    "C:\\Users\\khadap\\.nuget\\packages\\respite\\3.5.0\\respite.3.5.0.nupkg.sha512",
+    "C:\\Users\\khadap\\.nuget\\packages\\stackexchange.redis\\3.5.0\\stackexchange.redis.3.5.0.nupkg.sha512",
+    "C:\\Users\\khadap\\.nuget\\packages\\system.io.hashing\\10.0.13\\system.io.hashing.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

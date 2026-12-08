@@ -1,0 +1,7 @@
+Tuesday, 2026-12-01 - Identity endpoint review and corrections
+
+- Failed login responses now return HTTP 401 instead of HTTP 200.
+- The login response expiry now comes from the same generated JWT expiry and uses UTC DateTimeOffset.
+- Logout now requires authentication and records an audit event. Logout is stateless: clients must discard the access token, which remains valid until expiry.
+- Added sample requests for login, current-user lookup, and logout to src/Hosts/UFP.API/UFP.API.http.
+- Verification: API build succeeded with 0 warnings and 0 errors. `git diff --check` still reports trailing whitespace in already-modified files.

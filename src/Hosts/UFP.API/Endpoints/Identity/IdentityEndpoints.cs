@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Security.Principal;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Authorization;
 using UFP.Modules.Identity.Application.Interfaces;
 
 // using Microsoft.AspNetCore.Identity.Data;
@@ -14,8 +16,7 @@ namespace UFP.API.Endpoints.Identity
     {
         public static IEndpointRouteBuilder MapIdentityEndpoints(this IEndpointRouteBuilder endpoints)
         {
-            var group = endpoints.MapGroup("/api/identity")
-                .WithTags("Identity");
+            var group = endpoints.MapGroup("/api/identity").WithTags("Identity");
 
 
 
@@ -38,46 +39,67 @@ namespace UFP.API.Endpoints.Identity
             })
             .WithSummary("Authenticate a user and return an access token.")
             .Produces<LoginResponse>(StatusCodes.Status200OK)
-            .Produces<LoginResponse>(StatusCodes.Status401Unauthorized);
-            
+            .Produces<LoginResponse>(StatusCodes.Status401Unauthorized)
+            .Produces(StatusCodes.Status400BadRequest)
+            .Produces(StatusCodes.Status500InternalServerError);
+
+
 
             // ----------Logout API---------------------------------------------------------------------------------------
 
-        
+
             group.MapPost("/logout", async (IIdentityService identityService) =>
             {
                 await identityService.LogoutAsync();
                 return Results.Ok(new
                 {
-                    Message = "Discard this access token; it remains valid until it expires."
+                    Message = "Logout successful. Access token revoked."
                 });
             })
             .WithSummary("Record logout for the authenticated client; the JWT is not revoked.")
             .Produces(StatusCodes.Status200OK)
             .Produces(StatusCodes.Status401Unauthorized)
-            .RequireAuthorization();
+            .RequireAuthorization(new AuthorizeAttribute
+            {
+                AuthenticationSchemes = JwtBearerDefaults.AuthenticationScheme
+            });
 
 
 
             // ---------Get Current User Info API---------------------------------------------------------------------------------------
-            
-            group.MapGet("/me", (HttpContext context) =>
-            {
-                var user = context.User;
-            
-                return Results.Ok(new
-                {
-                    UserId = user.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value,
-                    Email = user.FindFirst(System.Security.Claims.ClaimTypes.Email)?.Value,
-                    UserName = user.Identity?.Name,
-                    Roles = user.FindAll(System.Security.Claims.ClaimTypes.Role)
-                                .Select(claim => claim.Value)
-                });
-            })
-            .RequireAuthorization();
 
-            return endpoints;
+            group.MapGet("/me",
+            async (IIdentityService identityService) =>
+            {
+                var currentUser = await identityService.GetCurrentUserAsync();
+                return currentUser is null ? Results.Unauthorized() : Results.Ok(currentUser);
+            })
+                .WithSummary("Returns information about the currently authenticated user.")
+                .Produces<CurrentUserResponse>(StatusCodes.Status200OK)
+                .Produces(StatusCodes.Status401Unauthorized)
+                .RequireAuthorization(new AuthorizeAttribute
+                {
+                    AuthenticationSchemes = JwtBearerDefaults.AuthenticationScheme
+                });
+
+            
+
+
+            group.MapPost(
+                "/refresh",
+                async ( RefreshTokenRequest request, IIdentityService identityService) =>
+                {
+                    var result = await identityService.RefreshTokenAsync(request);
+            
+                    return result is null
+                        ? Results.Unauthorized()
+                        : Results.Ok(result);
+                });
+
+
+                return endpoints;
+
         }
-        
+
     }
 }

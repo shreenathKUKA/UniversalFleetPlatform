@@ -10,22 +10,20 @@ namespace UFP.Modules.Identity.Infrastructure.Identity
 {
     public sealed class ApplicationUser : IdentityUser<Guid>
     {
-        public required string DisplayName { get; set;}
+        public required string DisplayName { get; set; }
 
-        public bool IsActive {get; set;} = true;
+        public bool IsActive { get; set; } = true;
 
-        public bool MustChangePassword {get; set;} = true;
+        public bool MustChangePassword { get; set; } = true;
 
-        public DateTimeOffset CreatedAtUtc {get; set;} = DateTimeOffset.UtcNow;
-    
-
-        public DateTimeOffset? LastLoginAtUtc {get; set;}
-
-        public Guid? CreatedByUserId {get; set;}
-        public Guid? UpdatedByUserId {get; set;}
-        public DateTimeOffset UpdatedAtUtc {get; set;} 
+        public DateTimeOffset CreatedAtUtc { get; set; } = DateTimeOffset.UtcNow;
 
 
+        public DateTimeOffset? LastLoginAtUtc { get; set; }
+
+        public Guid? CreatedByUserId { get; set; }
+        public Guid? UpdatedByUserId { get; set; }
+        public DateTimeOffset UpdatedAtUtc { get; set; }
 
 
 
@@ -33,7 +31,9 @@ namespace UFP.Modules.Identity.Infrastructure.Identity
 
 
 
-        
+
+
+
     }
 }
 

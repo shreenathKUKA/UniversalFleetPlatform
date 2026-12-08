@@ -8,7 +8,7 @@ namespace UFP.Modules.Identity.Infrastructure.Identity
 {
     public class ApplicationRole : IdentityRole<Guid>
     {
-        
+
     }
 }
 

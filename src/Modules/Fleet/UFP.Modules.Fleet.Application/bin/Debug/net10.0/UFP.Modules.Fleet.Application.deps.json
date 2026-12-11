@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UFP.Modules.Fleet.Application/1.0.0": {
+        "dependencies": {
+          "UFP.Modules.Fleet.Contracts": "1.0.0",
+          "UFP.Modules.Fleet.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UFP.Modules.Fleet.Application.dll": {}
+        }
+      },
+      "UFP.Modules.Fleet.Contracts/1.0.0": {
+        "runtime": {
+          "UFP.Modules.Fleet.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "UFP.Modules.Fleet.Domain/1.0.0": {
+        "runtime": {
+          "UFP.Modules.Fleet.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UFP.Modules.Fleet.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UFP.Modules.Fleet.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UFP.Modules.Fleet.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

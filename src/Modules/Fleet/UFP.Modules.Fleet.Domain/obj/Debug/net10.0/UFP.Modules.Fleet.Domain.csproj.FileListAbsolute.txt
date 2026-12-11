@@ -1,0 +1,12 @@
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\bin\Debug\net10.0\UFP.Modules.Fleet.Domain.deps.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\bin\Debug\net10.0\UFP.Modules.Fleet.Domain.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\bin\Debug\net10.0\UFP.Modules.Fleet.Domain.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.AssemblyInfoInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.AssemblyInfo.cs
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.csproj.CoreCompileInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.sourcelink.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\refint\UFP.Modules.Fleet.Domain.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\UFP.Modules.Fleet.Domain.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Domain\obj\Debug\net10.0\ref\UFP.Modules.Fleet.Domain.dll

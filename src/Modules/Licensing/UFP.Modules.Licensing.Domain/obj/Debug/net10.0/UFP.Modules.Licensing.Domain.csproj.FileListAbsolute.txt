@@ -1,0 +1,16 @@
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\bin\Debug\net10.0\UFP.Modules.Licensing.Domain.deps.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\bin\Debug\net10.0\UFP.Modules.Licensing.Domain.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\bin\Debug\net10.0\UFP.Modules.Licensing.Domain.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\bin\Debug\net10.0\UFP.Modules.Licensing.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\bin\Debug\net10.0\UFP.Modules.Licensing.Contracts.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.csproj.AssemblyReference.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.AssemblyInfoInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.AssemblyInfo.cs
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.csproj.CoreCompileInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.sourcelink.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modu.B006F8C9.Up2Date
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\refint\UFP.Modules.Licensing.Domain.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\UFP.Modules.Licensing.Domain.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Domain\obj\Debug\net10.0\ref\UFP.Modules.Licensing.Domain.dll

@@ -8,21 +8,34 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.0" />
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="StackExchange.Redis" Version="3.5.0" />
+    <PackageReference Include="StackExchange.Redis" />
+    <PackageReference Include="Swashbuckle.AspNetCore" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Modules\Identity\UFP.Modules.Identity.Infrastructure\UFP.Modules.Identity.Infrastructure.csproj" />
-    <ProjectReference Include="..\..\Modules\Identity\UFP.Modules.Identity.Application\UFP.Modules.Identity.Application.csproj" />
-    <ProjectReference Include="..\..\Modules\Identity\UFP.Modules.Identity.Contracts\UFP.Modules.Identity.Contracts.csproj" />
-    <ProjectReference Include="..\..\BuildingBlocks\UFP.Caching\UFP.Caching.csproj" />
-    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.0.0" />
+    <ProjectReference
+        Include="..\..\Modules\Identity\UFP.Modules.Identity.Infrastructure\UFP.Modules.Identity.Infrastructure.csproj" />
+
+    <ProjectReference
+        Include="..\..\Modules\Identity\UFP.Modules.Identity.Application\UFP.Modules.Identity.Application.csproj" />
+
+    <ProjectReference
+        Include="..\..\Modules\Identity\UFP.Modules.Identity.Contracts\UFP.Modules.Identity.Contracts.csproj" />
+
+    <ProjectReference
+        Include="..\..\BuildingBlocks\UFP.Caching\UFP.Caching.csproj" />
+
+    <ProjectReference
+        Include="..\..\Modules\Licensing\UFP.Modules.Licensing.Application\UFP.Modules.Licensing.Application.csproj" />
+
+    <ProjectReference
+        Include="..\..\Modules\Licensing\UFP.Modules.Licensing.Infrastructure\UFP.Modules.Licensing.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

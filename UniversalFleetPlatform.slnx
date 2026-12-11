@@ -1,4 +1,5 @@
 <Solution>
+
   <Folder Name="/src/" />
   <Folder Name="/src/BuildingBlocks/" />
   <Folder Name="/src/BuildingBlocks/UFP.Caching/">
@@ -8,11 +9,29 @@
     <Project Path="src/Hosts/UFP.API/UFP.API.csproj" />
   </Folder>
   <Folder Name="/src/Modules/" />
+
+  
+
+  <Folder Name="/src/Modules/Fleet/">
+    <Project Path="src/Modules/Fleet/UFP.Modules.Fleet.Application/UFP.Modules.Fleet.Application.csproj" />
+    <Project Path="src/Modules/Fleet/UFP.Modules.Fleet.Contracts/UFP.Modules.Fleet.Contracts.csproj" />
+    <Project Path="src/Modules/Fleet/UFP.Modules.Fleet.Domain/UFP.Modules.Fleet.Domain.csproj" />
+    <Project Path="src/Modules/Fleet/UFP.Modules.Fleet.Infrastructure/UFP.Modules.Fleet.Infrastructure.csproj" />
+  </Folder>
+
+
   <Folder Name="/src/Modules/Identity/">
     <Project Path="src/Modules/Identity/UFP.Modules.Identity.Application/UFP.Modules.Identity.Application.csproj" />
     <Project Path="src/Modules/Identity/UFP.Modules.Identity.Contracts/UFP.Modules.Identity.Contracts.csproj" />
     <Project Path="src/Modules/Identity/UFP.Modules.Identity.Domain/UFP.Modules.Identity.Domain.csproj" />
     <Project Path="src/Modules/Identity/UFP.Modules.Identity.Infrastructure/UFP.Modules.Identity.Infrastructure.csproj" />
+    
+  </Folder>
+  <Folder Name="/src/Modules/Licensing/">
+    <Project Path="src/Modules/Licensing/UFP.Modules.Licensing.Application/UFP.Modules.Licensing.Application.csproj" />
+    <Project Path="src/Modules/Licensing/UFP.Modules.Licensing.Contracts/UFP.Modules.Licensing.Contracts.csproj" />
+    <Project Path="src/Modules/Licensing/UFP.Modules.Licensing.Domain/UFP.Modules.Licensing.Domain.csproj" />
+    <Project Path="src/Modules/Licensing/UFP.Modules.Licensing.Infrastructure/UFP.Modules.Licensing.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/UFP.Modules.Identity.Tests/UFP.Modules.Identity.Tests.csproj" />

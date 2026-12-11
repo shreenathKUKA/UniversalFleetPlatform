@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UFP.Modules.Licensing.Domain/1.0.0": {
+        "dependencies": {
+          "UFP.Modules.Licensing.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "UFP.Modules.Licensing.Domain.dll": {}
+        }
+      },
+      "UFP.Modules.Licensing.Contracts/1.0.0": {
+        "runtime": {
+          "UFP.Modules.Licensing.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UFP.Modules.Licensing.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UFP.Modules.Licensing.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

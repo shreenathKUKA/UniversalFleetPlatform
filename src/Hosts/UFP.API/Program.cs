@@ -8,6 +8,9 @@ using UFP.Caching.DependencyInjection;
 using UFP.Modules.Identity.Application.Interfaces;
 using UFP.Modules.Identity.Contracts.Authentication;
 using UFP.API.Endpoints.Identity;
+using UFP.Modules.Licensing.Infrastructure.DependencyInjection;
+
+
 var builder = WebApplication.CreateBuilder(args);
 
 
@@ -39,6 +42,8 @@ builder.Services.AddCaching(builder.Configuration);
 // UFP modules
 builder.Services.AddIdentityModule(builder.Configuration);
 
+
+builder.Services.AddLicensingModule(builder.Configuration);
 
 // Authorization
 builder.Services.AddAuthorization();

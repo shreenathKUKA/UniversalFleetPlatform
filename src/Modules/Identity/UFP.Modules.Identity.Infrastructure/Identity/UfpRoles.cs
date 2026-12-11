@@ -1,41 +1,22 @@
+namespace UFP.Modules.Identity.Infrastructure.Identity;
 
-
-namespace UFP.Modules.Identity.Infrastructure.Identity
+public static class UfpRoles
 {
-    public static class UfpRoles
-    {
-        public const string SuperAdministrator = "SuperAdministrator";
-        public const string Administrator = "Administrator";
+    public const string SuperAdmin = "SuperAdmin";
+    public const string Admin = "Admin";
+    public const string IntegrationEngineer = "IntegrationEngineer";
+    public const string MaintenanceEngineer = "MaintenanceEngineer";
+    public const string Operator = "Operator";
 
-        public const string SubAdministrator = "SubAdministrator";
-
-        public const string IntegrationEngineer = "IntegrationEngineer";
-
-        public const string WarehouseManager = "WarehouseManager";
-
-        public const string Maintenance = "Maintenance";
-
-        public const string Operator = "Operator";
-
-        public const string Viewer = "Viewer";
-
-        public const string Service = "Service";
-
-        public static readonly string[] All =
-        [
-            SuperAdministrator,
-        Administrator,
-        SubAdministrator,
+    public static readonly string[] All =
+    [
+        SuperAdmin,
+        Admin,
         IntegrationEngineer,
-        WarehouseManager,
-        Maintenance,
-        Operator,
-        Viewer,
-        Service
-        ];
-    }
+        MaintenanceEngineer,
+        Operator
+    ];
 }
-
 
 
 

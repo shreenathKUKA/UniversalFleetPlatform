@@ -1,0 +1,12 @@
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\bin\Debug\net10.0\UFP.Modules.Fleet.Contracts.deps.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\bin\Debug\net10.0\UFP.Modules.Fleet.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\bin\Debug\net10.0\UFP.Modules.Fleet.Contracts.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.AssemblyInfoInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.AssemblyInfo.cs
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.sourcelink.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\refint\UFP.Modules.Fleet.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\UFP.Modules.Fleet.Contracts.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Fleet\UFP.Modules.Fleet.Contracts\obj\Debug\net10.0\ref\UFP.Modules.Fleet.Contracts.dll

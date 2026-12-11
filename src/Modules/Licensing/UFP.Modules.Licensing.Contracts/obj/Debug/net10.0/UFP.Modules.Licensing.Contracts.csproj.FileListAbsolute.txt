@@ -1,0 +1,12 @@
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\bin\Debug\net10.0\UFP.Modules.Licensing.Contracts.deps.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\bin\Debug\net10.0\UFP.Modules.Licensing.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\bin\Debug\net10.0\UFP.Modules.Licensing.Contracts.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.AssemblyInfoInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.AssemblyInfo.cs
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.sourcelink.json
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\refint\UFP.Modules.Licensing.Contracts.dll
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\UFP.Modules.Licensing.Contracts.pdb
+C:\Users\khadap\OneDrive - KUKA AG\Desktop\AMR Project\#Project Main\UPF\src\Modules\Licensing\UFP.Modules.Licensing.Contracts\obj\Debug\net10.0\ref\UFP.Modules.Licensing.Contracts.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UFP.Modules.Licensing.Contracts/1.0.0": {
+        "runtime": {
+          "UFP.Modules.Licensing.Contracts.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UFP.Modules.Licensing.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

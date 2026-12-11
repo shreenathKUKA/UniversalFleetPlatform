@@ -28,8 +28,8 @@ namespace UFP.Modules.Identity.Infrastructure.Seed
             // Seed/create roles
             await SeedRolesAsync();
 
-            // Seed/create Admin
-            await SeedSuperAdministratorAsync();
+            // Seed/create Super Admin
+            await SeedSuperAdminAsync();
         }
 
         private async Task SeedRolesAsync()
@@ -44,7 +44,7 @@ namespace UFP.Modules.Identity.Infrastructure.Seed
 
         }
 
-        private async Task SeedSuperAdministratorAsync()
+        private async Task SeedSuperAdminAsync()
         {
             var email = _configuration["SeedSuperAdmin:Email"];
             var password = _configuration["SeedSuperAdmin:Password"];
@@ -82,7 +82,7 @@ namespace UFP.Modules.Identity.Infrastructure.Seed
                     throw new InvalidOperationException($"Failed to create Super Administrator user: {errors}");
                 }
 
-                await _userManager.AddToRoleAsync(superAdminUser, UfpRoles.SuperAdministrator);
+                await _userManager.AddToRoleAsync(superAdminUser, UfpRoles.SuperAdmin);
 
 
 
